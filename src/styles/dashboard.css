@@ -1,0 +1,70 @@
+.dashboard{
+    display:flex;
+    background:#f4f4f4;
+    min-height:100vh;
+}
+
+.main{
+    flex:1;
+    margin-left:100px;
+    overflow-x:hidden;
+}
+
+/* ================= HERO ================= */
+
+.topCards{
+    display:flex;
+    gap:30px;
+    padding:35px;
+    align-items:stretch;
+}
+
+/* ================= MIDDLE ================= */
+
+.middleSection{
+    display:flex;
+    gap:30px;
+    padding:0 35px 35px;
+}
+
+.leftSection{
+    flex:1;
+}
+
+.chartsRow{
+    display:flex;
+    gap:30px;
+}
+
+.chartsRow > *{
+    flex:1;
+}
+
+.rightSection{
+    width:320px;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1200px){
+
+    .topCards{
+        flex-direction:column;
+    }
+
+    .middleSection{
+        flex-direction:column;
+    }
+
+    .chartsRow{
+        flex-direction:column;
+    }
+
+    .rightSection{
+        width:100%;
+    }
+
+}
